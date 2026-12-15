@@ -37,4 +37,8 @@ section:not(.hero) { padding: 35px 7%; }
 }
 @media (min-width: 1200px) {
 .hero { padding-left: max(8%,calc((100% - 1050px)/2)); }
+img {
+    max-width: 100%;
+    height: auto;
+}
 }
