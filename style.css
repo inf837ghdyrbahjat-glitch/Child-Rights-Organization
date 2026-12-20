@@ -14,6 +14,19 @@ h2 { color: #17364e; }
 .tag { color: #e96946; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
 section:not(.hero) { padding: 50px 8%; }
 .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+
+.activity-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.activity-img:hover {
+    transform: scale(1.05);
+}
+
 .cards article,.contact-info,form { padding: 22px; background: white; border-radius: 6px; }
 .cards h3 { color: #e96946; }
 .page { max-width: 1050px; margin: auto; }
